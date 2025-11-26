@@ -155,7 +155,6 @@ from customer c
 where r.room_area > 30.0;
 
 --Trigger--
-
 --17--
 create or replace function fn_check_insert_booking()
 returns trigger as
@@ -229,15 +228,3 @@ $$
         values (p_booking_id, p_payment_method, p_payment_date, p_payment_amount);
     end;
 $$;
-
-
-
-
-
-
-
-
-
-
-
-
